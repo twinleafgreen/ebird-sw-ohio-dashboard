@@ -1,0 +1,5 @@
+raw/
+logs/
+config.ini
+*.csv
+*.tsv
